@@ -1,0 +1,1 @@
+Container Tab Groups needs funding for continued development! [Sponsor @metastable-void](https://github.com/sponsors/metastable-void), the project lead.
