@@ -1,1 +1,1 @@
-Welcome to the TabArray wiki!
+Welcome to the Container Tab Groups (menhera-org/TabArray) wiki!
