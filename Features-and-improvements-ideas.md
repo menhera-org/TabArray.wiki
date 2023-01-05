@@ -1,0 +1,4 @@
+- Container Windows feature using WebExtensions popup and iframes. (Implements a tab browser)
+- Use Rust/WebAssembly.
+- Use frontend frameworks.
+- Rewrite part of the extension using sane interfaces.
