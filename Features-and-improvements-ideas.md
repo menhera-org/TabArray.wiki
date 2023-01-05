@@ -2,3 +2,4 @@
 - Use Rust/WebAssembly.
 - Use frontend frameworks.
 - Rewrite part of the extension using sane interfaces.
+- Allows for sorting tabs based on registrable domains.
