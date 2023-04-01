@@ -11,3 +11,4 @@ Welcome to the Container Tab Groups (menhera-org/TabArray) wiki!
 
 - Move to a nonpersistent background page.
 - Cleanup of code.
+- Compatibility with other major extensions.
